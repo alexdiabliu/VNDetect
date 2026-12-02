@@ -33,7 +33,7 @@
 // The XIAO sends HB/ALARM to the HM-10 over UART (D6 -> HM-10 RXD); the HM-10 transmits them
 // over BLE; the XIAO's BLE client receives them as if from the sensor node. The ACK comes back
 // over BLE -> HM-10 TXD -> XIAO D7, giving a real round-trip time.
-#define HM10_LOOPBACK_TEST 1
+#define HM10_LOOPBACK_TEST 0
 
 #include <BLEDevice.h>
 #if !USE_STEPPER

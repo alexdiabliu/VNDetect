@@ -1,1 +1,16 @@
+# Code Composer Studio (CCS) build artifacts & local metadata
+Debug/
+Release/
+.metadata/
+.launches/
+.settings/
+*.out
+*.obj
+*.d
+*.pp
+*.map
+
+# OS & Editor files
 .DS_Store
+Thumbs.db
+.vscode/
